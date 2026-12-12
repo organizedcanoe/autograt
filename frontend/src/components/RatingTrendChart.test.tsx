@@ -30,7 +30,7 @@ describe('RatingTrendChart', () => {
     const dots = screen.getAllByRole('link')
     expect(dots.map((dot) => dot.getAttribute('href'))).toEqual(['/day/2026-09-20', '/day/2026-09-22', '/day/2026-09-23'])
     expect(dots[1].querySelector('circle')).toHaveAttribute('fill', ratingColor(8))
-    expect(dots[1]).toHaveAccessibleName(/: rating 8, 2 entries$/)
+    expect(dots[1]).toHaveAccessibleName(/: rating 8 \(Great\), 2 entries$/)
   })
 
   it('opens the day when a dot is clicked', async () => {
