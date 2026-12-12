@@ -14,7 +14,7 @@ See [docs/development.md](docs/development.md) for prerequisites, running locall
 
 ## Making changes
 
-- **Backend** (`/backend`, ASP.NET Core 8): `async`/`await` for EF Core and endpoints, `DateTime.UtcNow` for dates, `400` for validation errors and `404` for not found.
+- **Backend** (`/backend`, ASP.NET Core 11): `async`/`await` for EF Core and endpoints, `DateTime.UtcNow` for dates, `400` for validation errors and `404` for not found.
 - **Frontend** (`/frontend`, React + TypeScript): functional components and hooks, strict typing (no `any`). Styling uses [Pico CSS](https://picocss.com/) with semantic HTML; avoid custom classes, custom CSS and inline styles.
 - Add or update tests (xUnit or Vitest) alongside your change.
 

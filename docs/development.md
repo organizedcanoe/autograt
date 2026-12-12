@@ -2,7 +2,7 @@
 
 ## Prerequisites
 
-- [.NET 8 SDK](https://dotnet.microsoft.com/download/dotnet/8.0)
+- [.NET 11 SDK](https://dotnet.microsoft.com/download/dotnet/11.0)
 - [Node.js 22](https://nodejs.org/)
 - [Docker](https://docs.docker.com/get-docker/) (production only)
 - PowerShell (optional, for `scripts/verify.ps1`)

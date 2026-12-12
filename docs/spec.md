@@ -322,7 +322,7 @@ The search endpoint performs full-text query matching across both `JournalSubEnt
 
   * **Rated day:** One smooth scale from red (0) through yellow/amber (5) to green (10). Every rating from 0 to 10 has its own distinct color, each step slightly greener than the one below.
 
-* Interaction: Clicking any day block opens the detail view for that specific day. Each block is named for screen readers (e.g. "Wed, Sep 23: rating 8, 2 entries").
+* Interaction: Clicking any day block opens the detail view for that specific day. Each block is named for screen readers (e.g. "Wed, Sep 23: rating 8 (Great), 2 entries").
 
 #### Day Detail & Append View
 
