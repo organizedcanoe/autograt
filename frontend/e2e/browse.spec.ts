@@ -19,7 +19,7 @@ test('browses past days from the day view and the history page', async ({ page }
   await openMenuItem(page, ADMIN_USERNAME, 'History')
   await expect(page.getByRole('searchbox')).toHaveCount(0)
   const calendar = page.locator('section').filter({ has: page.getByRole('heading', { name: 'Month calendar' }) })
-  await expect(calendar.locator(`a[href="/day/${today}"]`)).toHaveAccessibleName(/: rating 8, \d+ entries$/)
+  await expect(calendar.locator(`a[href="/day/${today}"]`)).toHaveAccessibleName(/: rating 8 \(Great\), \d+ entries$/)
 
   // The heatmap loads only when asked.
   const heatmap = page.locator('section').filter({ has: page.getByRole('heading', { name: 'Heatmap' }) })
@@ -27,7 +27,7 @@ test('browses past days from the day view and the history page', async ({ page }
   await heatmap.getByLabel('Range').selectOption('Last 365 days')
   await heatmap.getByRole('button', { name: 'Show' }).click()
   await expect(heatmap.getByRole('link')).toHaveCount(365)
-  await expect(heatmap.locator(`a[href="/day/${today}"]`)).toHaveAccessibleName(/: rating 8, \d+ entries$/)
+  await expect(heatmap.locator(`a[href="/day/${today}"]`)).toHaveAccessibleName(/: rating 8 \(Great\), \d+ entries$/)
 
   // Jump to a date starts on today.
   await expect(page.getByLabel('Date')).toHaveValue(today)
@@ -44,5 +44,5 @@ test('summarises the journal on the insights page', async ({ page }) => {
   await expect(page.getByRole('article', { name: 'All time' })).toContainText('8.0')
   await expect(page.getByRole('article', { name: 'Current streak' })).toContainText('1 day')
   await expect(page.getByLabel('Range')).toHaveValue('30')
-  await expect(page.locator(`a[href="/day/${localToday()}"]`)).toHaveAccessibleName(/: rating 8, \d+ entries$/)
+  await expect(page.locator(`a[href="/day/${localToday()}"]`)).toHaveAccessibleName(/: rating 8 \(Great\), \d+ entries$/)
 })
