@@ -34,5 +34,5 @@ test("a JSON export imported into another account shows up on that account's hea
   await expect(page.getByRole('status')).toContainText('1 day imported (0 replaced)')
 
   await page.goto('/')
-  await expect(todayBlock).toHaveAccessibleName(/: rating 8, \d+ entries$/)
+  await expect(todayBlock).toHaveAccessibleName(/: rating 8 \(Great\), \d+ entries$/)
 })
