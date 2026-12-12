@@ -1,9 +1,9 @@
 const RATINGS = Array.from({ length: 11 }, (_, rating) => rating)
+export const RATING_LABELS = ['Worst day ever', 'Terrible', 'Awful', 'Bad', 'Not great',
+  'Okay', 'Fine', 'Good', 'Great', 'Amazing', 'Best day ever'];
 
 function ratingLabel(rating: number): string {
-  if (rating === 0) return '0 – awful'
-  if (rating === 10) return '10 – amazing'
-  return String(rating)
+  return `${String(rating)} - ${RATING_LABELS[rating]}`
 }
 
 interface RatingSelectProps {
