@@ -48,7 +48,7 @@ describe('Heatmap', () => {
   it('describes each day for screen readers', () => {
     const blocks = renderHeatmap(buildDays({ 0: 8 }))
 
-    expect(blocks[0]).toHaveAccessibleName(/rating 8, 2 entries/)
+    expect(blocks[0]).toHaveAccessibleName(/rating 8 \(Great\), 2 entries/)
     expect(blocks[1]).toHaveAccessibleName(/no entry/)
   })
 
