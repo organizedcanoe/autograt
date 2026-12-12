@@ -75,7 +75,7 @@ describe('MonthCalendar', () => {
     expect(days[0]).toHaveTextContent('1')
     expect(days[0]).toHaveStyle({ backgroundColor: NO_ENTRY_COLOR })
     expect(days[14]).toHaveStyle({ backgroundColor: ratingColor(9) })
-    expect(days[14]).toHaveAccessibleName(/rating 9, 2 entries/)
+    expect(days[14]).toHaveAccessibleName(/rating 9 \(Amazing\), 2 entries/)
   })
 
   it('uses readable text on each rating colour', async () => {
