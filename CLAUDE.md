@@ -17,7 +17,7 @@
 * **Create EF Core Migration:** `cd backend && dotnet ef migrations add <MigrationName> --project Autograt.Api`
 * **Update DB:** `cd backend && dotnet ef database update --project Autograt.Api`
 
-## Backend Conventions (.NET 8 / C#)
+## Backend Conventions (.NET 11 / C#)
 * Use `async`/`await` for all EF Core and API endpoint operations.
 * Follow standard C# naming: PascalCase for classes/methods/properties, camelCase for local variables, `_camelCase` for private fields.
 * Database is SQLite. Ensure all date fields use `DateTime.UtcNow`.
