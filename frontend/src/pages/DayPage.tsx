@@ -5,6 +5,7 @@ import SubEntryCard from '../components/SubEntryCard'
 import TodayJournal from '../components/TodayJournal'
 import { useAsync } from '../hooks/useAsync'
 import { addDays, formatLongDate, isIsoDate, isPastDate } from '../utils/dates'
+import { RATING_LABELS } from '../components/RatingSelect'
 
 export default function DayPage() {
   const { date } = useParams()
@@ -83,5 +84,5 @@ function DayView({ date }: { date: string }) {
 }
 
 function ratingText(rating: number | null): string {
-  return rating === null ? 'unrated' : `${rating}/10`
+  return rating === null ? 'unrated' : `${rating}/10 (${RATING_LABELS[rating]})`
 }

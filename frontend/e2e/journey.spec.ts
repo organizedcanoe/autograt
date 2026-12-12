@@ -27,7 +27,7 @@ test('complete user journey: register, rate, heatmap, append, search', async ({ 
 
   // 3. The rating is saved and today's heatmap block reflects it.
   await expect(page.getByLabel('Change rating')).toHaveValue('8')
-  await expect(todayBlock).toHaveAccessibleName(/: rating 8, 2 entries$/)
+  await expect(todayBlock).toHaveAccessibleName(/: rating 8 \(Great\), 2 entries$/)
 
   // 4. Open the day view and append a note to a specific sub-entry.
   await todayBlock.click()
