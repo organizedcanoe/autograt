@@ -93,7 +93,7 @@ export default function SubEntryCard({ subEntry, onAppend, onEdit, onDelete, onD
           onCancel={() => setEditing(false)}
         />
       ) : (
-        <p>{subEntry.content}</p>
+        <p style={{ whiteSpace: 'pre-line' }}>{subEntry.content}</p>
       )}
       {subEntry.appends.length > 0 && (
         <ul>
