@@ -1,4 +1,4 @@
-FROM mcr.microsoft.com/dotnet/sdk:8.0 AS build
+FROM mcr.microsoft.com/dotnet/sdk:11.0 AS build
 ARG VERSION=0.0.0-dev
 ARG COMMIT=local
 WORKDIR /src
@@ -8,7 +8,7 @@ COPY . .
 RUN dotnet publish -c Release -o /app/publish --no-restore \
     /p:Version=$VERSION /p:InformationalVersion=$VERSION+$COMMIT
 
-FROM mcr.microsoft.com/dotnet/aspnet:8.0 AS runtime
+FROM mcr.microsoft.com/dotnet/aspnet:11.0 AS runtime
 ARG BUILD_DATE=
 WORKDIR /app
 ENV ASPNETCORE_HTTP_PORTS=8080
